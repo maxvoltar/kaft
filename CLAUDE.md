@@ -131,7 +131,7 @@ No device has been bought yet.
 
 ## State of this folder
 
-- Cloned from https://github.com/koreader/koreader on 2026-11-21 (master). KOReader's remote is named `upstream`. Kaft's own code lives in the private GitHub repo https://github.com/maxvoltar/kaft (remote `origin`, created 2026-11-21). Private is fine under the AGPL until Kaft is distributed. Nothing has been committed or pushed yet.
+- Cloned from https://github.com/koreader/koreader on 2026-11-21 (master). KOReader's remote is named `upstream`. Kaft's own code lives in the private GitHub repo https://github.com/maxvoltar/kaft (remote `origin`, created 2026-11-21). Private is fine under the AGPL until Kaft is distributed. Work happens on the `main` branch (pushed); `master` still matches KOReader.
 - All bundled components (git submodules) are downloaded.
 - The Mac preview has NOT been built yet. Run `./kaft-setup.sh` once (installs build tools with Homebrew, then builds; expect a long first build).
 - After that, `./kaft-preview.sh` opens the preview at the Clara's screen size (1072 x 1448, 300 DPI).
