@@ -1,0 +1,30 @@
+name: Idea or request
+description: Suggest a change that would make reading better
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Kaft leaves out anything that does not help you read. Tell us what
+        gets in the way while you read, more than the feature you have in mind.
+  - type: dropdown
+    id: version
+    attributes:
+      label: Which Kaft
+      options:
+        - Kaft for CrossPoint
+        - Kaft for KOReader
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What gets in the way
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea

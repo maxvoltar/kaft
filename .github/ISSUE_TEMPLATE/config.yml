@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Kaft features and differences
+    url: https://github.com/maxvoltar/kaft/blob/main/docs/kaft-features.md
+    about: What both versions do, and where they differ on purpose.

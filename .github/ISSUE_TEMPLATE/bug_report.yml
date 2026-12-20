@@ -1,0 +1,46 @@
+name: Something is wrong
+description: Kaft does something it should not, or looks wrong
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: version
+    attributes:
+      label: Which Kaft
+      options:
+        - Kaft for CrossPoint
+        - Kaft for KOReader
+        - Both
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: e.g. Metalio E-Ink 4 Plus, Kindle Paperwhite 12
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: Kaft version
+      description: Shown in Settings > About.
+      placeholder: e.g. 1.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you saw, and what you expected instead.
+      placeholder: |
+        1. Open a book
+        2. Tap ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or logs
+      description: Drag images or files here if you have them.
