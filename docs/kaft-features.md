@@ -58,8 +58,8 @@ CrossPoint fork; the KOReader fork has no written copy yet (see the audit).
 | Welcome screen (no books at all) | "Kaft is an experimental CrossPoint fork…" + "Tap + to start adding books" | "Copy books to the folder X on this device and they show up here." | 🟨 Open: different copy |
 | Header: logo, Add books, divider, Settings, control panel last | Yes | Yes | ✅ |
 | Add books | File transfer screen: Wi-Fi transfer, hotspot, Calibre, USB drive, OPDS | Sheet: OPDS catalog, Calibre, USB storage (only the ones that exist) | 🟦 Ecosystem (assumed, needs OK) |
-| Book sheet (hold a book) | Mark as finished/unread (a Reading book offers both, unread keeps its place), Book details, Remove from device | Same, plus Hide from library | 🟨 Open: hiding is KO only |
-| Hidden books (Settings > Library) | No | Yes | 🟨 Open: KO only, not an ecosystem need |
+| Book sheet (hold a book) | Mark as finished/unread (a Reading book offers both, unread keeps its place), Hide from library, Book details, Remove from device | Same | ✅ (CP on the claude branch, 20 Dec) |
+| Hidden books (Settings > Library): tap reads, hold puts it back | Yes | Yes | ✅ (CP on the claude branch, 20 Dec) |
 | Remove from device is instant, folder delete asks once | Yes | Yes | ✅ |
 | Book details | Title, Author, Status, File name, Language, Series, Book in series, ISBN, ASIN; Information / Chapters switch | Title, Author, Status, Series, Language, Pages, File name, Folder, Size, Description | 🟨 Open: different rows |
 | Books folder setting | No (whole SD card) | Yes (Kindle: whole Kindle minus its own folders; loose books moved to a books folder once) | 🟦 Ecosystem (assumed, needs OK) |
@@ -84,7 +84,7 @@ CrossPoint fork; the KOReader fork has no written copy yet (see the audit).
 | Font sheet | Font family, Font size, Font weight, Text anti-aliasing, Focus reading | Font family, Font size, Font weight | 🟨 Open |
 | Font family list: Allo first with Kaft mark, "Variable" tag | Yes | Yes | ✅ |
 | Spacing & layout | Orientation, Line height, Word and letter spacing, Extra paragraph spacing, Indentation, Alignment, Screen margin, Hyphenation | Same minus letter spacing | 🟦 Ecosystem: KOReader's engine has no letter spacing (assumed) |
-| Advanced settings | Status bar, Page turning, Embedded style, Publisher fonts, Image display, Dictionary | Status bar, Page turning, Embedded style, Publisher fonts, Dictionary, Highlights | 🟨 Open: Image display CP only, Highlights KO only |
+| Advanced settings | Status bar, Page turning, Embedded style, Publisher fonts, Image display, Dictionary | Status bar, Page turning, Embedded style, Publisher fonts, Dictionary | 🟨 Open: Image display CP only. Highlights removed from KO (Tim, 20 Dec) |
 | Status bar settings: full screen over the live status bar | Yes | Yes | ✅ |
 | Page turning > Tap targets: four layouts | Text choices | Picture cards (2:3) | 🟨 Open: which one is the design? |
 | Page turning, other rows | Next/Previous page gestures, Long press, Auto page turn (designed sheets) | KOReader's own page turn menu, shown as Kaft rows | 🟨 Open |
@@ -98,7 +98,7 @@ CrossPoint fork; the KOReader fork has no written copy yet (see the audit).
 | Feature | CP | KO | Status |
 |---|---|---|---|
 | Hold a word: toolbar of tiles, two teardrop handles | 3 tiles: Look up, Add clipping, Add bookmark | 6 tiles: Translate, QR code, Highlight, Add note, Dictionary, Search | 🟨 Open: likely partly ecosystem, but the sets should be chosen on purpose |
-| Hold one word opens the tiles, not the dictionary | Yes | Yes (setting "Dictionary on single word" in Highlights can change it) | 🟨 Open: KO has a setting CP doesn't |
+| Hold one word opens the tiles, not the dictionary | Yes | Yes | ✅ (KO setting removed, Tim, 20 Dec) |
 
 ### Control panel
 
@@ -107,6 +107,7 @@ CrossPoint fork; the KOReader fork has no written copy yet (see the audit).
 | Brightness and warmth sliders, warmth button | Yes | Yes | ✅ |
 | Auto warmth shown on the warmth row | Disabled row reading "Auto warmth" | Row reads "Auto warmth"; tapping opens the schedule | 🟨 Open: small behaviour difference |
 | Tiles | Sleep device, Invert colors, Bluetooth (when built in) | Sleep device, Invert colors, Wi-Fi | 🟦 Hardware/ecosystem (assumed, needs OK) |
+| Tile height | Square, a third of the row (98 design px on its screens) | Square on small screens, capped at 98 design px like the reader menu tiles | ✅ (Tim, 20 Dec) |
 
 ### Settings
 
@@ -116,7 +117,7 @@ CrossPoint fork; the KOReader fork has no written copy yet (see the audit).
 | System | Language, Keyboard layouts, Show hidden files, Show file extensions, Clock, SD card firmware update, About, Clear reading cache, Check for updates | Language, Time, Auto suspend (KOReader's own menus) | 🟦 Ecosystem for updates and firmware. 🟨 Open: the rest |
 | Display | Auto warmth, UI font (font, size, weight), Show battery %, Sleep screen, Time to sleep, Restore light on wake, Quick resume on timeout, Refresh frequency, Screen offset | Show battery %, Sleep screen, Auto warmth, Refresh frequency, Scale, Screen offset | 🟨 Open: order differs; see Scale and Sleep screen below |
 | Controls | Button mapping, Haptic feedback | No group | 🟦 Hardware for haptics (assumed). 🟨 Open: Kobo and some Kindles have page buttons |
-| Library | Show books as, Use book metadata, Refresh library | Show books as, Books folder, Hidden books, Collections, Bookmark browser | 🟨 Open |
+| Library | Show books as, Use book metadata, Hidden books, Refresh library | Show books as, Books folder, Hidden books, Collections, Bookmark browser | 🟨 Open |
 | Connectivity | Wi-Fi networks, Bluetooth page turner, CrossPoint sync, OPDS servers, Plugins on/off | Wi-Fi, restore Wi-Fi (KOReader's own menus) | 🟨 Open: OPDS is under Connectivity in CP, under + in the Library in KO |
 | Plugins | CrossPoint plugin catalog and Plugin Hub | Reading statistics, Calibre, Export highlights and notes | 🟦 Ecosystem (Tim, 20 Dec) |
 
@@ -145,6 +146,7 @@ CrossPoint fork; the KOReader fork has no written copy yet (see the audit).
 | Status line in the reader | Top margin, above the first text line | In the title's place in the status bar | 🟨 Open |
 | Waiting copy: no ellipsis, no "Loading", reader words | Rewritten 20 Dec (all languages lose the ellipsis) | KOReader's own messages still have them | ✅ CP (waiting for a build). 🟨 KO |
 | Pop-ups become bottom sheets | Option picker and confirmations | All of KOReader's confirmations, lists, messages, pickers, text inputs | ✅ |
+| Dimming behind sheets, menus and the control panel | Test patch (20 Dec, not merged): sparse 1-pixel black dots, 1 in 4 above sheets and the reader menu, 1 in 8 below the control panel, pure black and white | Gray veil (30%), kept for now | 🟨 Open: Tim tests the dots on CP devices first, KO follows if he keeps them |
 | Message screens (icon, title, line, optional button) | Yes | Empty states only | 🟨 Open: check KO errors |
 
 ### Keyboard
@@ -157,7 +159,7 @@ CrossPoint fork; the KOReader fork has no written copy yet (see the audit).
 
 | Feature | CP | KO | Status |
 |---|---|---|---|
-| Schedule: day level, night level, starts warmer, warmest from, back to day | Yes, whole hours, 10% steps | Yes, whole hours, 5% steps, plus "Night mode at night" | 🟨 Open: steps and the night mode row |
+| Schedule: day level, night level, starts warmer, warmest from, back to day | Yes, whole hours, 10% steps, plus "Night mode at night" | Yes, whole hours, 5% steps, plus "Night mode at night" | 🟨 Open: steps. Night mode row in both (CP on the claude branch, 20 Dec) |
 | Devices without warm light | Hidden | "Auto night mode" (turns night mode on and off) | 🟦 Hardware (assumed, needs OK) |
 | Needs a set clock | Yes, synced over Wi-Fi | Host OS clock | 🟦 Hardware |
 
@@ -181,6 +183,14 @@ CrossPoint fork; the KOReader fork has no written copy yet (see the audit).
 | Version names | 1.1.0 | alpha-1, alpha-2 | 🟨 Open: two numbering schemes |
 
 ---
+
+### Screen refresh and speed
+
+| Feature | CP | KO | Status |
+|---|---|---|---|
+| Full refresh while reading | Refresh frequency setting | Refresh frequency setting; on REAGL Kindles (Paperwhite 12 and other recent Kindles) the default is Never and pages with images don't flash, like the Kindle's own reader. Opening a book and going back to the library use REAGL there too, without a flash | 🟦 Hardware (KO 7d706d1, Tim, 20 Dec) |
+| Menus and screens without flashing | Panel waveforms tuned per device | B&W MTK Kindles use GL16 for menus and screens in day mode (KOReader leaves it to the driver, which flashes grays) | 🟦 Hardware (KO 7d706d1, Tim, 20 Dec) |
+| Unused plugins left out | n/a | 18 KOReader plugins Kaft never shows are not loaded (plus the keyboard plugin on Kindle); turning one on in KOReader's plugin list brings it back | 🟦 Ecosystem (KO 7d706d1, Tim, 20 Dec) |
 
 ## 3. Deliberate exceptions so far
 
