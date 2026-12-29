@@ -8,8 +8,9 @@ one design that fits the reader you have.
 
 Find your reader and take the file next to it. This list is updated every hour.
 
-"Not yet" means nobody has told us they tried Kaft on that reader. It may not
-work as it should, and if you try it, we'd love to hear how it went.
+Kaft is tested on the Metalio E-Ink 4 Plus, the Xteink X4 Pro and the Kindle
+Paperwhite (12th generation). The other readers haven't been tried yet, so Kaft
+may not work as it should there. If you try it, please tell us how it went.
 
 <!-- downloads:start -->
 | Your reader | File | Version | Tried on a real one | Install |
