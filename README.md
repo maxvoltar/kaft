@@ -49,6 +49,12 @@ CrossPoint, an AI agent may be able to
 [make one with you](https://github.com/maxvoltar/kaft-crosspoint/blob/theme/docs/agent-install.md),
 at your own risk.
 
+## How to use Kaft
+
+[The guide](docs/guide.md) is for every reader: adding books, the swipes and taps,
+the sleep screen, syncing between readers, updating, and what to do when
+something goes wrong.
+
 ## Report a problem or share an idea
 
 [Open an issue](https://github.com/maxvoltar/kaft/issues/new/choose) and say
