@@ -7,17 +7,11 @@ body:
       value: |
         Kaft leaves out anything that does not help you read. Tell us what
         gets in the way while you read, more than the feature you have in mind.
-  - type: dropdown
-    id: version
+  - type: input
+    id: device
     attributes:
-      label: Which Kaft
-      options:
-        - Kaft for CrossPoint
-        - Kaft for KOReader
-        - Both
-        - Not sure
-    validations:
-      required: true
+      label: Your reader
+      placeholder: e.g. Metalio E-Ink 4 Plus, Kindle Paperwhite 12
   - type: textarea
     id: problem
     attributes:

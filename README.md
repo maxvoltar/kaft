@@ -1,70 +1,66 @@
 # Kaft
 
-Kaft is an e-reader interface designed from scratch: your books are the home
-screen, and everything that does not help you read is left out. It comes in
-two versions that share one design.
-
-| Version | For | Code and downloads |
-|---|---|---|
-| Kaft for CrossPoint | Metalio E-Ink 4 Plus (Xteink X4 Pro experimental) | [kaft-crosspoint](https://github.com/maxvoltar/kaft-crosspoint) |
-| Kaft for KOReader | Kindle, Kobo, PocketBook and other devices KOReader runs on | [kaft-koreader](https://github.com/maxvoltar/kaft-koreader) |
+Kaft is a calm interface for e-readers, designed from scratch. Your books are
+the home screen, and everything that doesn't help you read is left out. It's
+one design that fits the reader you have.
 
 ## Downloads
 
-The newest version of each, updated every hour.
+Find your reader and take the file next to it. This list is updated every hour.
+
+"Not yet" means nobody has told us they tried Kaft on that reader. It may not
+work as it should, and if you try it, we'd love to hear how it went.
 
 <!-- downloads:start -->
-### Kaft for CrossPoint
-
-[Kaft 1.1.0](https://github.com/maxvoltar/kaft-crosspoint/releases/tag/1.1.0), 2026-12-18. [How to install](https://github.com/maxvoltar/kaft-crosspoint#install).
-
-| Device | Download |
-|---|---|
-| Metalio E-Ink 4 Plus | [kaft-1.1.0-metalio_eink4_plus.bin](https://github.com/maxvoltar/kaft-crosspoint/releases/download/1.1.0/kaft-1.1.0-metalio_eink4_plus.bin) |
-| Xteink X4 Pro (experimental) | [kaft-1.1.0-x4pro.bin](https://github.com/maxvoltar/kaft-crosspoint/releases/download/1.1.0/kaft-1.1.0-x4pro.bin) |
-
-### Kaft for KOReader
-
-[Kaft for KOReader, alpha 2](https://github.com/maxvoltar/kaft-koreader/releases/tag/alpha-2) (pre-release), 2026-12-19. [How to install](https://github.com/maxvoltar/kaft-koreader#install).
-
-| Device | Download |
-|---|---|
-| Kindle with firmware 5.16.3 or newer | [kaft-kindlehf-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-kindlehf-alpha-2.zip) |
-| Kindle Paperwhite 2 and newer, older firmware | [kaft-kindlepw2-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-kindlepw2-alpha-2.zip) |
-| Kindle Touch and the first Paperwhite | [kaft-kindle-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-kindle-alpha-2.zip) |
-| Kobo with firmware 5 | [kaft-kobov5-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-kobov5-alpha-2.zip) |
-| Kobo | [kaft-kobo-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-kobo-alpha-2.zip) |
-| PocketBook Verta, Verta Color and InkPad One | [kaft-pocketbookhf-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-pocketbookhf-alpha-2.zip) |
-| PocketBook | [kaft-pocketbook-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-pocketbook-alpha-2.zip) |
-| reMarkable Paper Pro, Paper Pro Move and Pure | [kaft-remarkable-aarch64-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-remarkable-aarch64-alpha-2.zip) |
-| reMarkable 1 and 2 | [kaft-remarkable-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-remarkable-alpha-2.zip) |
-| Cervantes | [kaft-cervantes-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-cervantes-alpha-2.zip) |
-| Bookeen | [kaft-bookeen-alpha-2.zip](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-bookeen-alpha-2.zip) |
-| Android (most devices) | [kaft-android-arm64-alpha-2.apk](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-android-arm64-alpha-2.apk) |
-| Android (older devices) | [kaft-android-arm-alpha-2.apk](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-android-arm-alpha-2.apk) |
-| Android (x86_64) | [kaft-android-x86_64-alpha-2.apk](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-android-x86_64-alpha-2.apk) |
-| Android (x86) | [kaft-android-x86-alpha-2.apk](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-android-x86-alpha-2.apk) |
-| Mac with Apple silicon | [kaft-macos-11.0-arm64-alpha-2.7z](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-macos-11.0-arm64-alpha-2.7z) |
-| Mac with Intel | [kaft-macos-10.15-x86_64-alpha-2.7z](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-macos-10.15-x86_64-alpha-2.7z) |
-| Linux (Intel or AMD) | [deb](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-linux-amd64-alpha-2.deb) · [AppImage](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-linux-x86_64-alpha-2.AppImage) · [tar.xz](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-linux-x86_64-alpha-2.tar.xz) |
-| Linux (64-bit ARM) | [AppImage](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-linux-aarch64-alpha-2.AppImage) · [deb](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-linux-arm64-alpha-2.deb) · [tar.xz](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-linux-arm64-alpha-2.tar.xz) |
-| Linux (32-bit ARM) | [AppImage](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-linux-armhf-alpha-2.AppImage) · [deb](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-linux-armhf-alpha-2.deb) · [tar.xz](https://github.com/maxvoltar/kaft-koreader/releases/download/alpha-2/kaft-linux-armhf-alpha-2.tar.xz) |
+| Your reader | File | Version | Tried on a real one | Install |
+|---|---|---|---|---|
+| Metalio E-Ink 4 Plus | [Download](https://github.com/maxvoltar/kaft-crosspoint/releases/download/1.1.0/kaft-1.1.0-metalio_eink4_plus.bin) | [1.1.0](https://github.com/maxvoltar/kaft-crosspoint/releases/tag/1.1.0) | Yes | [Steps](https://github.com/maxvoltar/kaft-crosspoint#install) |
+| Xteink X4 Pro | [Download](https://github.com/maxvoltar/kaft-crosspoint/releases/download/1.1.0/kaft-1.1.0-x4pro.bin) | [1.1.0](https://github.com/maxvoltar/kaft-crosspoint/releases/tag/1.1.0) | Yes | [Steps](https://github.com/maxvoltar/kaft-crosspoint#install) |
+| Kindle with firmware 5.16.3 or newer | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-kindlehf-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Yes, on a Paperwhite (12th generation) | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Kindle Paperwhite 2 and newer, with older firmware | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-kindlepw2-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Kindle Touch and the first Paperwhite | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-kindle-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Kobo with a software version starting with 4 | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-kobo-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Kobo with a software version starting with 5 | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-kobov5-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| PocketBook Verta, Verta Color and InkPad One | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-pocketbookhf-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Other PocketBooks | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-pocketbook-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| reMarkable Paper Pro, Paper Pro Move and Pure | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-remarkable-aarch64-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| reMarkable 1 and 2 | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-remarkable-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Cervantes | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-cervantes-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Bookeen | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-bookeen-1.2.0.zip) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Android, most devices | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-android-arm64-1.2.0.apk) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Android, older devices | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-android-arm-1.2.0.apk) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Android with an Intel or AMD chip | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-android-x86_64-1.2.0.apk) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Android with an older Intel or AMD chip | [Download](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-android-x86-1.2.0.apk) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Linux on Intel or AMD | [deb](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-linux-amd64-1.2.0.deb) · [AppImage](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-linux-x86_64-1.2.0.AppImage) · [tar.xz](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-linux-x86_64-1.2.0.tar.xz) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Linux on 64-bit ARM | [AppImage](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-linux-aarch64-1.2.0.AppImage) · [deb](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-linux-arm64-1.2.0.deb) · [tar.xz](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-linux-arm64-1.2.0.tar.xz) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
+| Linux on 32-bit ARM | [AppImage](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-linux-armhf-1.2.0.AppImage) · [deb](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-linux-armhf-1.2.0.deb) · [tar.xz](https://github.com/maxvoltar/kaft-koreader/releases/download/1.2.0/kaft-linux-armhf-1.2.0.tar.xz) | [1.2.0](https://github.com/maxvoltar/kaft-koreader/releases/tag/1.2.0) | Not yet | [Steps](https://github.com/maxvoltar/kaft-koreader#install) |
 <!-- downloads:end -->
 
-## Report a problem or ask for something
+Your reader isn't in the list? Then there is no file for it yet. If it can run
+CrossPoint, an AI agent may be able to
+[make one with you](https://github.com/maxvoltar/kaft-crosspoint/blob/theme/docs/agent-install.md),
+at your own risk.
 
-All issues for both versions live here, in one place.
-[Open an issue](https://github.com/maxvoltar/kaft/issues/new/choose) and pick
-which version you use. Not sure? Pick "Both" or "Not sure".
+## Report a problem or share an idea
 
-## Labels
+[Open an issue](https://github.com/maxvoltar/kaft/issues/new/choose) and say
+which reader you have. A photo of the screen helps a lot. "It works fine on my
+reader" helps too.
 
-- **CrossPoint**, **KOReader**, **Both**: which version the issue is about.
-- **bug**, **enhancement**, **question**: what kind of issue it is.
-- Device labels, such as **Metalio E-Ink 4 Plus** or **Kindle**, when it only
-  happens on one device.
+## For developers
 
-## Shared docs
+Kaft is built on two open source projects, and each has its own code:
 
-- [Kaft features](docs/kaft-features.md): what both versions do, and where
-  they differ on purpose (hardware, screen size or ecosystem).
+- [kaft-crosspoint](https://github.com/maxvoltar/kaft-crosspoint), a fork of
+  [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader),
+  for small readers such as the Metalio E-Ink 4 Plus and Xteink X4 Pro.
+- [kaft-koreader](https://github.com/maxvoltar/kaft-koreader), a fork of
+  [KOReader](https://github.com/koreader/koreader), for Kindle, Kobo,
+  PocketBook, reMarkable, Android and the rest.
+
+[Kaft features](docs/kaft-features.md) is our technical list of what both do
+and where they differ on purpose.
+
+Issues for both live here. The labels **CrossPoint**, **KOReader** and
+**Both** say which code an issue is about, and labels such as **Kindle** say
+that it only happens on that reader.
