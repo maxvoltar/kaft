@@ -1,3 +1,5 @@
+![Three readers running Kaft: a Metalio E-Ink 4 Plus with the Library, a Kindle Paperwhite with a book open, and an Xteink X4 Pro with the sleep clock](docs/images/kaft-on-three-readers.jpg)
+
 # Kaft
 
 Kaft is a calm interface for e-readers, designed from scratch. Your books are
