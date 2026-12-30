@@ -39,8 +39,6 @@ FORKS = [
         ("android-arm-", "Android, older devices", NO),
         ("android-x86_64", "Android with an Intel or AMD chip", NO),
         ("android-x86-", "Android with an older Intel or AMD chip", NO),
-        ("macos-11.0-arm64", "Mac with Apple silicon", NO),
-        ("macos-10.15-x86_64", "Mac with Intel", NO),
         ("linux-x86_64", "Linux on Intel or AMD", NO),
         ("linux-amd64", "Linux on Intel or AMD", NO),
         ("linux-aarch64", "Linux on 64-bit ARM", NO),
