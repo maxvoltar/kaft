@@ -1,6 +1,6 @@
 # How to use Kaft
 
-This guide is for Kaft 1.2.0, on any reader. Haven't installed it yet?
+This guide is for Kaft 1.2.1, on any reader. Haven't installed it yet?
 [Find your reader](../README.md#downloads) and follow the steps next to it.
 
 Kaft works the same way everywhere, but some steps depend on your reader. Then
@@ -57,7 +57,8 @@ files to them, such as [OpenMTP](https://github.com/ganeshrvel/openmtp).
 ### On a Kobo and other readers
 
 If you see **USB storage** under **+** in the Library, start it there and
-connect the cable. If you don't, leave Kaft with **Settings > Exit Kaft** and
+connect the cable. When you're done, eject the drive on your computer before you
+unplug the cable. If you don't, leave Kaft with **Settings > Exit Kaft** and
 copy books the way you normally do on that device.
 
 ### From Calibre or an online catalog
@@ -102,6 +103,11 @@ it out of sight, use **Hide from library**.
 | Tap the middle | Opens the menu, with the font, spacing, chapters and more |
 | Hold a word | Look it up, save it as a clipping or add a bookmark |
 | Hold a word, then drag | Selects more text |
+| Swipe up or down along the left side | Makes the light brighter or dimmer, down to off |
+| Swipe up or down along the right side | Makes the light warmer or cooler. Does nothing while auto warmth is on or the light is off |
+
+To turn off the swipes along the sides, open the menu and go to **Advanced
+settings > Side swipes**.
 
 To change where you tap, open the menu and go to **Advanced settings > Page
 turning > Tap targets**.
@@ -129,7 +135,8 @@ Choose what you see in **Settings > Display > Sleep screen**:
 
 - **Book cover** shows the book you're reading. **Tiled** shows the whole cover
   and fills the edges with mirrored copies, **Fill** makes it fill the screen,
-  and **Fit** shows the whole cover and leaves the edges empty.
+  and **Fit** shows the whole cover and leaves the edges empty. A new Kaft
+  starts with Fill.
 - **Clock** shows the time, with the book's cover inside the digits if you like.
   It updates every minute and uses a little more battery. Only on the Metalio
   E-Ink 4 Plus, Xteink X4 Pro, Kindle and Kobo.
@@ -160,8 +167,10 @@ another reader. It needs Wi-Fi and a free account.
 3. Fill in a username and password.
 4. Tap **Sign up** the first time. On your next readers, fill in the same name
    and password and tap **Sign in**.
-5. Set **Document matching** to **Binary** on every reader. Small readers start
-   with **Filename**, and the two don't find each other's books.
+
+Update every reader to Kaft 1.2.1 or newer first, so that they recognize the same
+books. Did you change **Document matching** on a Kindle, Kobo or other reader?
+Set it back to **Binary**.
 
 Put the exact same file of a book on each reader. Two versions of one book count
 as two different books.
@@ -194,7 +203,7 @@ Bookeen. Your books, your place in them and your settings stay.
 [the list](../README.md#downloads) and install it over the old one.
 
 **Do you have alpha 1 or 2 on your Kindle, Kobo or other reader?** Those can't
-update themselves. Install 1.2.0 by hand once, and after that updates come
+update themselves. Install the newest version by hand once, and after that updates come
 through Settings.
 
 What's new is on the release pages:
@@ -248,7 +257,7 @@ cleans itself more often, with a short flash.
 ### Kaft doesn't start any more
 
 - **Small readers:** install Kaft again with a USB cable. The steps are under
-  "Over USB" on [the 1.2.0 page](https://github.com/maxvoltar/kaft-crosspoint/releases/tag/1.2.0).
+  "Over USB" on [the release page](https://github.com/maxvoltar/kaft-crosspoint/releases/latest).
   Your books stay on the memory card.
 - **Kindle and Kobo:** copy Kaft to the reader again, as in
   [the install steps](https://github.com/maxvoltar/kaft-koreader/blob/main/doc/kaft/testing.md).
@@ -257,7 +266,7 @@ cleans itself more often, with a short flash.
 ### You want to go back to what you had
 
 - **Small readers:** see "Go back" on
-  [the 1.2.0 page](https://github.com/maxvoltar/kaft-crosspoint/releases/tag/1.2.0).
+  [the release page](https://github.com/maxvoltar/kaft-crosspoint/releases/latest).
 - **Kindle, Kobo and others:** see
   [Go back to KOReader](https://github.com/maxvoltar/kaft-koreader/blob/main/doc/kaft/testing.md#go-back-to-koreader).
 

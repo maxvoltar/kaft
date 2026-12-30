@@ -27,7 +27,7 @@ FORKS = [
         ("kindlehf", "Kindle with firmware 5.16.3 or newer", "Yes, on a Paperwhite (12th generation)"),
         ("kindlepw2", "Kindle Paperwhite 2 and newer, with older firmware", NO),
         ("kindle-", "Kindle Touch and the first Paperwhite", NO),
-        ("kobo-", "Kobo with a software version starting with 4", NO),
+        ("kobo-", "Kobo with a software version starting with 4", "Yes, on a Libra 2"),
         ("kobov5", "Kobo with a software version starting with 5", NO),
         ("pocketbookhf", "PocketBook Verta, Verta Color and InkPad One", NO),
         ("pocketbook-", "Other PocketBooks", NO),
