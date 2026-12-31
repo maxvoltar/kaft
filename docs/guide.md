@@ -1,6 +1,7 @@
 # How to use Kaft
 
-This guide is for Kaft 1.2.1, on any reader. Haven't installed it yet?
+This guide is for Kaft 1.2.2 on small readers, and 1.2.3 on Kindle, Kobo and
+others. Haven't installed it yet?
 [Find your reader](../README.md#downloads) and follow the steps next to it.
 
 Kaft works the same way everywhere, but some steps depend on your reader. Then
@@ -46,17 +47,24 @@ You can also take the memory card out and copy books to it with a computer.
 
 ### On a Kindle
 
+1. In the Library, tap **+** and then **USB drive**.
+2. Connect the Kindle to your computer with a cable that carries data. A drive
+   called "Kaft" shows up.
+3. Copy your books to it and eject the drive. Kaft adds the books to the Library.
+
+**Can't find USB drive under +?** Then copy the books this way:
+
 1. In Kaft, open **Settings** and tap **Exit Kaft** at the top.
 2. Connect the Kindle to your computer and copy your books to its `books`
    folder. Make that folder if it isn't there.
 3. Unplug the Kindle and start Kaft again.
 
-Newer Kindles don't show up in Finder on a Mac. You need an app that can copy
+Newer Kindles don't show up in Finder on a Mac this way. You need an app that can copy
 files to them, such as [OpenMTP](https://github.com/ganeshrvel/openmtp).
 
 ### On a Kobo and other readers
 
-If you see **USB storage** under **+** in the Library, start it there and
+If you see **USB drive** under **+** in the Library, start it there and
 connect the cable. When you're done, eject the drive on your computer before you
 unplug the cable. If you don't, leave Kaft with **Settings > Exit Kaft** and
 copy books the way you normally do on that device.
@@ -169,8 +177,8 @@ another reader. It needs Wi-Fi and a free account.
    and password and tap **Sign in**.
 
 Update every reader to Kaft 1.2.1 or newer first, so that they recognize the same
-books. Did you change **Document matching** on a Kindle, Kobo or other reader?
-Set it back to **Binary**.
+books. Did you change **Match books by** on a Kindle, Kobo or other reader?
+Set it back to **File contents**.
 
 Put the exact same file of a book on each reader. Two versions of one book count
 as two different books.
@@ -182,9 +190,9 @@ this on the reader you stop on, and then on the one you go on with.
 
 - **Small readers** go to the furthest place by themselves. They only ask when
   they can't tell which one that is.
-- **Kindle, Kobo and others** ask. **Apply remote progress** takes you to the
-  place from the other reader. **Upload local progress** keeps the place you're
-  at and sends it.
+- **Kindle, Kobo and others** ask. **Use the other device's place** takes you
+  to the place from the other reader. **Keep this device's place** keeps the
+  place you're at and sends it.
 
 To send your place when the reader goes to sleep, turn on **Sync on sleep** in
 **Settings > Progress sync**.
