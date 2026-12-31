@@ -11,8 +11,9 @@ one design that fits the reader you have.
 Find your reader and take the file next to it. This list is updated every hour.
 
 Kaft is tested on the Metalio E-Ink 4 Plus, the Xteink X4 Pro and the Kindle
-Paperwhite (12th generation), and testers use it on a Kobo Libra 2. On the other
-readers, Kaft may not work as it should yet. If you try it, please tell us how it went.
+Paperwhite (12th generation), and testers use it on a Kindle Paperwhite
+(11th generation) and a Kobo Libra 2. On the other readers, Kaft may not work as
+it should yet. If you try it, please tell us how it went.
 
 <!-- downloads:start -->
 | Your reader | File | Version | Tried on a real one | Install |

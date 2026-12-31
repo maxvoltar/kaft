@@ -1,7 +1,6 @@
 # How to use Kaft
 
-This guide is for Kaft 1.2.3 on small readers, and 1.2.5 on Kindle, Kobo and
-others. Haven't installed it yet?
+This guide is for Kaft 1.2.6. Haven't installed it yet?
 [Find your reader](../README.md#downloads) and follow the steps next to it.
 
 Kaft works the same way everywhere, but some steps depend on your reader. Then
@@ -213,12 +212,27 @@ this on the reader you stop on, and then on the one you go on with.
 To send your place when the reader goes to sleep, turn on **Sync on sleep** in
 **Settings > Progress sync**.
 
+### Finished books and ratings
+
+If you're signed in to CrossPoint Sync, Kaft also tells it when you finish a book,
+mark it as finished or unread, and give it stars. KOReader's server and your own
+server don't get these.
+
+- **Small readers** send them the next time they sync. With **Sync on sleep** on,
+  that's also when the reader goes to sleep.
+- **Kindle, Kobo and others** send them after a few seconds if Wi-Fi is on.
+  Otherwise they go along the next time you're connected.
+
+Your other readers don't take over the stars or the finished mark. The book's
+title and author go along if **Send book details** is on. You can turn that off
+in **Settings > Progress sync > Advanced**.
+
 ## Update Kaft
 
 1. Charge the reader, or connect it to power.
 2. Open **Settings > System > Check for updates**. The reader needs Wi-Fi.
-3. If there is a new version, tap **Update** and leave the reader alone until
-   Kaft is back.
+3. If there is a new version, tap **Download and install** and leave the reader
+   alone until Kaft is back. Before 1.2.6, that button is called **Update**.
 
 This works on small readers, Kindle, Kobo, PocketBook, reMarkable, Cervantes and
 Bookeen. Your books, your place in them and your settings stay.

@@ -24,7 +24,7 @@ FORKS = [
         ("sticky", "Seeed reTerminal Sticky", NO),
     ]),
     ("kaft-koreader", [
-        ("kindlehf", "Kindle with firmware 5.16.3 or newer", "Yes, on a Paperwhite (12th generation)"),
+        ("kindlehf", "Kindle with firmware 5.16.3 or newer", "Yes, on a Paperwhite (11th and 12th generation)"),
         ("kindlepw2", "Kindle Paperwhite 2 and newer, with older firmware", NO),
         ("kindle-", "Kindle Touch and the first Paperwhite", NO),
         ("kobo-", "Kobo with a software version starting with 4", "Yes, on a Libra 2"),
