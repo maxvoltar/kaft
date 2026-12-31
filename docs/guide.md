@@ -1,6 +1,6 @@
 # How to use Kaft
 
-This guide is for Kaft 1.2.2 on small readers, and 1.2.4 on Kindle, Kobo and
+This guide is for Kaft 1.2.3 on small readers, and 1.2.5 on Kindle, Kobo and
 others. Haven't installed it yet?
 [Find your reader](../README.md#downloads) and follow the steps next to it.
 
@@ -85,7 +85,7 @@ Both are under **+** on every reader:
 | Do this | What happens |
 |---|---|
 | Swipe down from the top edge | Opens the control panel, with the light, inverted colors and sleep |
-| Swipe up from the bottom edge | Takes you back to the Library |
+| Swipe up from the bottom edge | Takes you back to the Library. From Unread or Finished, it takes you to Reading |
 | Swipe right from the left edge, in menus and settings | Goes back |
 | Tap outside a menu, or swipe it down | Closes it |
 
@@ -96,11 +96,24 @@ Both are under **+** on every reader:
 | Tap a book | Opens it |
 | Press and hold a book | Lets you mark it as finished, put it in a series, hide it, see its details or remove it |
 | Tap beside the cover, on Reading | Shows the next or previous book you're reading |
-| Swipe up or down, on Unread and Finished | Scrolls. Here, a swipe up doesn't take you anywhere: you're already home |
+| Swipe up or down, on Unread and Finished | Scrolls, as long as you don't start at the bottom edge |
 | Tap a stack of covers | Opens the series |
 
 **Remove from device** deletes the book right away, without asking. To only take
 it out of sight, use **Hide from library**.
+
+**To rate a book,** use the stars you see when you finish it. Or press and hold
+the book later and open **Book details**. Tap a star, and tap it again for half a
+star less. To take the rating away, tap the first star until it's empty.
+
+**To see a book's chapters** without opening it, tap **Chapters** in **Book
+details**.
+
+### Make everything smaller or larger
+
+Choose a size in **Settings > Display > Scale**, from XS to XL. The text in your
+books keeps its own size. Of the small readers, only the Metalio E-Ink 4 Plus and
+Xteink X4 Pro have this.
 
 ### In a book
 
@@ -169,16 +182,19 @@ another reader. It needs Wi-Fi and a free account.
 ### Set it up
 
 1. Open **Settings > Progress sync**.
-2. **On Kindle, Kobo and others:** set **Sync server URL** to
-   `https://sync.crosspointreader.com`. Small readers use that server already.
-   The one these readers start with has been down on and off since August 2026.
+2. Tap **Server** and choose **CrossPoint Sync**. The KOReader server has been
+   down on and off since August 2026. Do you have your own server? Choose
+   **Custom** and fill in its address.
 3. Fill in a username and password.
-4. Tap **Sign up** the first time. On your next readers, fill in the same name
-   and password and tap **Sign in**.
+4. Tap **Create account** the first time. On your next readers, choose the same
+   server, fill in the same name and password, and tap **Sign in**.
+
+Once you're signed in, the first row shows the server and your username. To
+change them, tap **Sign out** first.
 
 Update every reader to Kaft 1.2.1 or newer first, so that they recognize the same
-books. Did you change **Match books by** on a Kindle, Kobo or other reader?
-Set it back to **File contents**.
+books. Did you change **Match books by**, under **Advanced**? Set it back to
+**File contents**.
 
 Put the exact same file of a book on each reader. Two versions of one book count
 as two different books.
@@ -248,8 +264,8 @@ cleans itself more often, with a short flash.
 
 ### Sync doesn't work
 
-- Check that both readers have the same **Sync server URL**, username and
-  **Document matching**.
+- Check that both readers have the same server and username, and the same
+  **Match books by** under **Advanced**.
 - Check that both have the exact same file of the book.
 - **Sync progress** only shows in the menu once you are signed in.
 
