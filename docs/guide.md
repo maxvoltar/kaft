@@ -1,6 +1,6 @@
 # How to use Kaft
 
-This guide is for Kaft 1.2.2 on small readers, and 1.2.3 on Kindle, Kobo and
+This guide is for Kaft 1.2.2 on small readers, and 1.2.4 on Kindle, Kobo and
 others. Haven't installed it yet?
 [Find your reader](../README.md#downloads) and follow the steps next to it.
 
