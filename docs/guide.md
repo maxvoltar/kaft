@@ -1,6 +1,6 @@
 # How to use Kaft
 
-This guide is for Kaft 1.2.6. Haven't installed it yet?
+This guide is for Kaft 1.2.7. Haven't installed it yet?
 [Find your reader](../README.md#downloads) and follow the steps next to it.
 
 Kaft works the same way everywhere, but some steps depend on your reader. Then
@@ -79,6 +79,9 @@ Both are under **+** on every reader:
 
 ## Find your way around
 
+The first time you start Kaft, **Welcome to Kaft** explains the most important
+swipes and holds. It shows up once. Here is the whole list.
+
 ### On every screen
 
 | Do this | What happens |
@@ -95,6 +98,7 @@ Both are under **+** on every reader:
 | Tap a book | Opens it |
 | Press and hold a book | Lets you mark it as finished, put it in a series, hide it, see its details or remove it |
 | Tap beside the cover, on Reading | Shows the next or previous book you're reading |
+| Swipe up or down along the sides, on Reading | Changes the light: brightness on the left, warmth on the right, as in a book |
 | Swipe up or down, on Unread and Finished | Scrolls, as long as you don't start at the bottom edge |
 | Tap a stack of covers | Opens the series |
 
@@ -126,8 +130,8 @@ Xteink X4 Pro have this.
 | Swipe up or down along the left side | Makes the light brighter or dimmer, down to off |
 | Swipe up or down along the right side | Makes the light warmer or cooler. Does nothing while auto warmth is on or the light is off |
 
-To turn off the swipes along the sides, open the menu and go to **Advanced
-settings > Side swipes**.
+To turn off the swipes along the sides, also on Reading, open the menu and go to
+**Advanced settings > Side swipes**.
 
 To change where you tap, open the menu and go to **Advanced settings > Page
 turning > Tap targets**.
